@@ -1,4 +1,4 @@
-This project is being published early on in my way through THe Odin Project curriculum. I am completing it to make sure I have practices the fundamentals of HTML and version control before collaborating on more complicated projects. 
+This project is being published early on in my way through THe Odin Project curriculum. I am completing it to make sure I have practiced the fundamentals of HTML and version control before collaborating on more complicated projects. 
 
 This will include:
     - Making a new repo
